@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:java.agentscope.io)",
+      "WebSearch"
+    ]
+  }
+}
